@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "lasersustainable: IoU-based geometric conformity of laser-cut parts"
+type: software
+license: MIT
+repository-code: "https://github.com/adibmprg/lasersustainable"
+authors:
+  - family-names: Asmal
+    given-names: Sapta
+    orcid: "https://orcid.org/0009-0000-1145-3249"
+  - family-names: Mapparaga
+    given-names: Adib
+    orcid: "https://orcid.org/0009-0008-3474-205X"
+  - family-names: Jannah
+    given-names: Fathinah Nur
+    orcid: "https://orcid.org/0009-0008-4257-3444"
+preferred-citation:
+  type: article
+  title: "Computer Vision-Based Evaluation of Geometric Conformity in Acrylic Laser Cutting Using Intersection over Union Analysis"
+  authors:
+    - family-names: Asmal
+      given-names: Sapta
+    - family-names: Mapparaga
+      given-names: Adib
+    - family-names: Jannah
+      given-names: Fathinah Nur
+  journal: "Journal of Engineering Management and Systems Engineering"
+  year: 2026
+  notes: "Under review (manuscript JEMSE-12566)."

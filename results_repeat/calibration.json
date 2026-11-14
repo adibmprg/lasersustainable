@@ -1,0 +1,14 @@
+{
+ "n": 4,
+ "scale_px_per_mm": 32.948712774190724,
+ "mm_per_px": 0.03035019931896449,
+ "scale_fit_min": 32.80442444323736,
+ "scale_fit_max": 33.17121515013591,
+ "scale_fit_cv_pct": 0.5113645036140176,
+ "design_width_mm": 30.3375,
+ "design_height_mm": 36.2875,
+ "design_area_mm2": 656.4732014009496,
+ "design_perimeter_mm": 183.38963969791064,
+ "part_height_px_at_scale": 1195.626414793446,
+ "part_width_px_at_scale": 999.581573787011
+}
