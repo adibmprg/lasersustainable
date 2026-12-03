@@ -78,7 +78,9 @@ figures/                paper figures (PNG + SVG)
 
 ## Reproducing the results
 
-Python ≥ 3.10.
+Python ≥ 3.10. The results in `results/` and the figures in the article were produced with **Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, OpenCV 5.0.0 (opencv-python 5.0.0.93) and Matplotlib 3.11.2**. To reproduce them exactly, install the pinned versions with `pip install -r requirements-lock.txt`; `requirements.txt` gives the minimum versions the code is expected to work with.
+
+Release [`v1.1`](https://github.com/adibmprg/lasersustainable/releases/tag/v1.1) is the version that corresponds to the results reported in the article (JEMSE-12566, minor revision).
 
 ```bash
 pip install -r requirements.txt

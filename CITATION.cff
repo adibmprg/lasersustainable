@@ -4,6 +4,8 @@ title: "lasersustainable: IoU-based geometric conformity of laser-cut parts"
 type: software
 license: MIT
 repository-code: "https://github.com/adibmprg/lasersustainable"
+version: "1.1"
+date-released: "2026-12-03"
 authors:
   - family-names: Asmal
     given-names: Sapta

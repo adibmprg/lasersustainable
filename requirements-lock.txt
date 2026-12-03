@@ -1,0 +1,7 @@
+# Exact versions used to produce the results reported in the article
+# (Python 3.13.18). Install with: pip install -r requirements-lock.txt
+numpy==2.5.3
+scipy==1.18.1
+opencv-python==5.0.0.93
+matplotlib==3.11.2
+pytest==9.1.1
